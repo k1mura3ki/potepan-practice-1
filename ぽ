@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Webページのタイトル</title>
+    # Webページの情報を記載します
+  </head>
+  <body>
+    # ブラウザに表示するコンテンツを記載します
+  </body>
+</html>

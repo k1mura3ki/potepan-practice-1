@@ -1,0 +1,24 @@
+.cards {
+  display: flex;
+  gap: 24px;
+}
+
+.
+
+.red {
+  background-color: red;
+}
+
+.blue {
+  background-color: blue;
+}
+
+.green {
+  background-color: green;
+}
+
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+  }
+}
