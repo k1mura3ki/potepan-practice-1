@@ -1,0 +1,189 @@
+body{
+    margin:0;
+}
+
+header{
+    display:flex;
+    position: relative;
+    box-shadow:0px 15px 20px 0px rgba(0,0,0,0.05);
+    z-index:5;
+    justify-content: space-between;
+    align-items:center;
+    padding:20px 36px;
+}
+
+
+
+header img{
+    display:block;
+    border:0;
+    height: 18px;
+    width:auto;
+    vertical-align: middle;
+}
+.headermenu-list{
+    display:flex;
+    align-items:center;
+    gap:24px;
+    list-style:none;
+    margin:0;
+    padding:0
+justify-content:space-between;
+}
+
+
+.ul{
+  list-style:none;  
+  transition:opacity 0.2s;
+}
+.ul:hover{
+    opacity:0.8;
+}
+.header-nav-item a{
+    color:#333;
+    display:inline-block;
+    text-decoration:none;
+    
+}
+
+
+.header-nav-item a span:first-child{
+    font-family:"Lato",sans-serif;
+    font-size:12px;
+    line-height:14.4px;
+    font-weight: 700;
+}
+
+.header-nav-item a span{
+    display:block;
+    font-weight:700;
+    text-align:center;
+}
+.header-nav-item a span:last-child{
+    display:block;
+    font-family:"Hiragino Kaku Gothic ProN","ヒラギノ角ゴ　ProN W3" ;
+    font-size:10px;
+    font-weight:700;
+
+}
+.header-nav-item a.header-button{
+    align-items: center;
+    font-family:"Hiragino Kaku Gothic ProN","ヒラギノ角ゴ　ProN W3" ;
+    background-color: #F79214;
+    color:#fff;
+    border:none;
+    border-radius:38px;
+    display:inline-flex;
+flex-direction:column;
+font-weight:700;
+justify-content: center;
+text-decoration: none;
+text-align: center;
+width: auto;
+font-size:12px;
+height:40px;
+padding: 0 20px;
+margin-right: 0;
+}ß
+.sankaku{
+    position:absolute;
+    top:70px;
+    left:0px;
+    z-index:1;
+    height:348px;
+}
+
+.migisankaku{
+    position:absolute;
+    bottom:70px;
+    right:0px;
+}
+.kapuseru{
+    position:absolute;
+    z-index:-1;
+    top:84px;
+    transform:translateY(130px);
+    left:-70px;
+    vertical-align: middle;
+}
+
+.mainvisual{
+    top:-70px;
+    min-width: 1px;
+    right:0;
+    width:70px;
+    
+}
+.firstviewcontainer{
+max-width: 1120px;
+margin-left: auto;
+margin-right: auto;
+position:relative; 
+display:block;
+}
+
+.firstviewcontent{
+    position:relative;
+    width:fit-content;
+    margin-left:30px;
+    margin-top:-80px; 
+    padding:0;
+    display: block;
+
+}
+.firstviewcontenttitle{
+    color:#333;
+    font-family:Lato,sans-sarif,"Hiragino Kaku Gothic ProN";
+    font-size:28px;
+    font-weight:800; 
+    line-height: 42px;
+    margin-bottom:16px;
+    padding:0
+    margin-left:0;
+    display:block;
+}
+
+.NO1{
+    min-height:1px;
+    position:absolute;
+    top:-120px;
+    right:-50px;
+}
+
+.firstviewcontentbutton{
+    align-items: center;
+    font-family:"游ゴシック", YuGothic, "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS PGothic";
+    background-color: #F79214;
+    color:#fff;
+    border:none;
+    border-radius:38px;
+    cursor:pointer;
+    display:flex;
+font-weight:700;
+justify-content: center;
+text-decoration: none;
+text-align: center;
+margin-bottom:10px;
+width: 100%;
+fontsize: 16px;
+height:64px;
+}
+
+@media  screen and(min-width:768px) {
+.firstviewcontentbutton {
+    transition:opacity 0.2s;
+}}
+
+.firstviewcontentbutton:hover{
+    opacity:0.8;
+}
+.firstviewcontentcaption{
+    color:#333;
+    font-size: 12px;
+    line-height:16px;
+    margin:0;
+    padding:0;
+    display:block;
+    font-family:"游ゴシック", YuGothic, "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo,"MSPゴシック","MS PGothic";
+font-weight:400;
+}
